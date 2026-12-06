@@ -1,0 +1,6 @@
+# เผยแพร่เฉพาะตัวสไลด์ · speaker notes และไฟล์อื่นเก็บไว้ในเครื่อง
+*
+!.gitignore
+!.nojekyll
+!index.html
+!README.md
